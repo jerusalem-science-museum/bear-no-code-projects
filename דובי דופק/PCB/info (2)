@@ -1,0 +1,333 @@
+{
+  "uuid": "14031684c3b1c97d6b1243c4e5a740f8",
+  "path": "Offline/DFPLAYER_2",
+  "name": "DFPLAYER_2",
+  "content": "",
+  "created_at": "2025-04-16 19:16:36",
+  "updated_at": "2025-04-16 23:56:23",
+  "stick": "",
+  "documents": [
+    {
+      "uuid": "24041430c4dc3b96ade0b729b40959af",
+      "title": "DFPLAYER_2",
+      "description": "Apr 2025 small version",
+      "docType": "1",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "7d6ad2af30774b3d99500cdf2064c276": 1,
+        "eda3af0dd4f3457ca763df30e3ac5d73": 2,
+        "92c32ceaaac84139add7ebda884f0a47": 2,
+        "5563491116b5449a9a46d9ad40c4d199": 4,
+        "637415f70eb949abfaeba2abe658ee9b": 3,
+        "a9aa2b14f188405792fa87ac344499a4": 2,
+        "a75e0b0ac2a54cd29d2b86da3540e893": 1,
+        "8036a91e115646429f38d52b8e887996": 1,
+        "0a946c7016fd4d509a924ee60a3f6700": 1,
+        "ba561d6ea8c64514bc5815a107be09c3": 2,
+        "cc15325c2b654e61bb74642b0ca1e832": 1,
+        "b210af5a1436310a86e8b108e2e5a90b": 2,
+        "b9126dca6316fd5ce40a4f870ab302ac": 2,
+        "154b66255b01a09bf1c88bb1ea89be78": 1,
+        "3646b252d5d947a6bf54ec6583d5b242": 1
+      },
+      "BOM": [
+        [
+          "Value",
+          "Quantity",
+          "Package",
+          "Components",
+          "CustomPara"
+        ],
+        [
+          "MP3-TF-16P",
+          1,
+          "MP3-TF-16P",
+          "B1",
+          {
+            "BOM_Manufacturer Part": "",
+            "puuid": "8968fab564e743feaa89f13fab82c1e4",
+            "uuid": "7d6ad2af30774b3d99500cdf2064c276"
+          }
+        ],
+        [
+          "1uF",
+          3,
+          "C0603",
+          "C1,C9,C10",
+          {
+            "BOM_Manufacturer Part": "CL10A105KB8NNNC",
+            "puuid": "f8151fdc728a41ebbc304e11d39e5437",
+            "uuid": "637415f70eb949abfaeba2abe658ee9b",
+            "BOM_Supplier": "LCSC",
+            "BOM_Manufacturer": "SAMSUNG(三星)",
+            "BOM_Supplier Part": "C15849",
+            "BOM_JLCPCB Part Class": "Basic Part"
+          }
+        ],
+        [
+          "10uF",
+          4,
+          "C0603",
+          "C2,C6,C7,C8",
+          {
+            "BOM_Manufacturer Part": "CL10A106MA8NRNC",
+            "puuid": "f8151fdc728a41ebbc304e11d39e5437",
+            "uuid": "5563491116b5449a9a46d9ad40c4d199",
+            "BOM_Supplier": "LCSC",
+            "BOM_Manufacturer": "SAMSUNG(三星)",
+            "BOM_Supplier Part": "C96446",
+            "BOM_JLCPCB Part Class": "Basic Part"
+          }
+        ],
+        [
+          "100nF",
+          1,
+          "C0603",
+          "C3",
+          {
+            "BOM_Manufacturer Part": "CC0603KRX7R9BB104",
+            "puuid": "f8151fdc728a41ebbc304e11d39e5437",
+            "uuid": "154b66255b01a09bf1c88bb1ea89be78",
+            "BOM_Supplier": "LCSC",
+            "BOM_Manufacturer": "YAGEO(国巨)",
+            "BOM_Supplier Part": "C14663",
+            "BOM_JLCPCB Part Class": "Basic Part"
+          }
+        ],
+        [
+          "470nF",
+          2,
+          "C0603",
+          "C4,C5",
+          {
+            "BOM_Manufacturer Part": "CL10B474KA8NNNC",
+            "puuid": "f8151fdc728a41ebbc304e11d39e5437",
+            "uuid": "b9126dca6316fd5ce40a4f870ab302ac",
+            "BOM_Supplier": "LCSC",
+            "BOM_Manufacturer": "SAMSUNG(三星)",
+            "BOM_Supplier Part": "C1623",
+            "BOM_JLCPCB Part Class": "Basic Part"
+          }
+        ],
+        [
+          "DFPLAYER_OUT",
+          1,
+          "AUDIO-TH_PJ-3200-3A",
+          "CN1",
+          {
+            "BOM_Manufacturer Part": "PJ-3200-3A",
+            "puuid": "56c52345d17a4f3c8e6fa04aed103e55",
+            "uuid": "3646b252d5d947a6bf54ec6583d5b242",
+            "BOM_Supplier": "LCSC",
+            "BOM_Manufacturer": "韩国韩荣",
+            "BOM_Supplier Part": "C709202",
+            "BOM_JLCPCB Part Class": "Extended Part"
+          }
+        ],
+        [
+          "640456-2",
+          1,
+          "CONN-TH_KF2510-2A",
+          "CON_SPK",
+          {
+            "BOM_Supplier": "LCSC",
+            "BOM_Manufacturer": "TE Connectivity",
+            "BOM_Manufacturer Part": "640456-2",
+            "BOM_Supplier Part": "C86502",
+            "BOM_JLCPCB Part Class": "Extended Part",
+            "puuid": "9ba63133985d42cda948c6301d2bf7d5",
+            "uuid": "a75e0b0ac2a54cd29d2b86da3540e893"
+          }
+        ],
+        [
+          "DC003-1.3",
+          1,
+          "DC-IN-TH_DC003-1.3",
+          "DC2",
+          {
+            "BOM_Manufacturer Part": "DC003-1.3",
+            "puuid": "b40aa8a7743b4304bf7af82ef6890d13",
+            "uuid": "8036a91e115646429f38d52b8e887996",
+            "BOM_Supplier": "LCSC",
+            "BOM_Manufacturer": "SHOU HAN(首韩)",
+            "BOM_Supplier Part": "C668594",
+            "BOM_JLCPCB Part Class": "Extended Part"
+          }
+        ],
+        [
+          "HDR-M-2.54_1x8",
+          2,
+          "HDR-M-2.54_1X8",
+          "J1,J2",
+          {
+            "BOM_Supplier Part": "C190820",
+            "BOM_Supplier": "LCSC",
+            "BOM_Manufacturer": "",
+            "BOM_Manufacturer Part": "",
+            "puuid": "fb11a1cdebf6433b8a3c664a100689e6",
+            "uuid": "92c32ceaaac84139add7ebda884f0a47"
+          }
+        ],
+        [
+          "HDR-M-2.54_1x2",
+          2,
+          "HDR-M-2.54_1X2",
+          "J5,J6",
+          {
+            "BOM_Supplier Part": "C124375",
+            "BOM_Supplier": "LCSC",
+            "BOM_Manufacturer": "",
+            "BOM_Manufacturer Part": "",
+            "puuid": "70aa5812f21f4991bf427395d51849f4",
+            "uuid": "a9aa2b14f188405792fa87ac344499a4"
+          }
+        ],
+        [
+          "10kΩ",
+          2,
+          "R0603",
+          "R11,R21",
+          {
+            "BOM_Manufacturer Part": "0603WAF1002T5E",
+            "puuid": "398691f1f785460098bbe5ee6590333c",
+            "uuid": "b210af5a1436310a86e8b108e2e5a90b",
+            "BOM_Supplier": "LCSC",
+            "BOM_Manufacturer": "UNI-ROYAL(厚声)",
+            "BOM_Supplier Part": "C25804",
+            "BOM_JLCPCB Part Class": "Basic Part"
+          }
+        ],
+        [
+          "长柄旋转电位器",
+          2,
+          "RES-ADJ-TH_RV09",
+          "RPL,RPR",
+          {
+            "BOM_Supplier": "LCSC",
+            "BOM_Supplier Part": "C2874842",
+            "BOM_Manufacturer": "null",
+            "BOM_Manufacturer Part": "长柄旋转电位器",
+            "BOM_JLCPCB Part Class": "Extended Part",
+            "puuid": "08842a68e5644655bc648513ffbbbdbb",
+            "uuid": "eda3af0dd4f3457ca763df30e3ac5d73"
+          }
+        ],
+        [
+          "6.0*6.0*6.0",
+          2,
+          "SW-SMD_4P-L6.0-W6.0-P4.50-LS8.6",
+          "SW1,SW2",
+          {
+            "BOM_Manufacturer Part": "6.0*6.0*6.0",
+            "BOM_Supplier": "LCSC",
+            "BOM_Supplier Part": "C5127964",
+            "BOM_Manufacturer": "BOOMELE(博穆精密)",
+            "puuid": "afb7360433864876990e591f0036107c",
+            "uuid": "ba561d6ea8c64514bc5815a107be09c3",
+            "BOM_JLCPCB Part Class": "Extended Part"
+          }
+        ],
+        [
+          "PAM8403DR",
+          1,
+          "SOIC-16_L9.9-W3.9-P1.27-LS6.0-BL",
+          "U1",
+          {
+            "BOM_Manufacturer Part": "PAM8403DR-H",
+            "puuid": "5cafa9ae5a9e4b2ab529c9f08b47eb94",
+            "uuid": "cc15325c2b654e61bb74642b0ca1e832",
+            "BOM_Supplier": "LCSC",
+            "BOM_Manufacturer": "DIODES(美台)",
+            "BOM_Supplier Part": "C17337",
+            "BOM_JLCPCB Part Class": "Extended Part"
+          }
+        ],
+        [
+          "MICRO 6.4JB",
+          1,
+          "MICRO-USB-SMD_C2681558",
+          "USB1",
+          {
+            "BOM_Manufacturer Part": "MICRO 6.4JB",
+            "puuid": "14820ec80d6d4597ab6f8d130bd3a1b6",
+            "uuid": "0a946c7016fd4d509a924ee60a3f6700",
+            "BOM_Supplier": "LCSC",
+            "BOM_Manufacturer": "SHOU HAN(首韩)",
+            "BOM_Supplier Part": "C2681558",
+            "BOM_JLCPCB Part Class": "Extended Part"
+          }
+        ]
+      ],
+      "updateTime": 1744835039,
+      "createTime": 1649757984,
+      "histories": [],
+      "created_at": "2022-04-12 13:06:24",
+      "updated_at": "2025-04-16 23:23:59"
+    },
+    {
+      "uuid": "f52168d30f8814cda4604e7eda1239b4",
+      "title": "PCB_DFPLAYER",
+      "filename": "PCB_DFPLAYER.json",
+      "description": "",
+      "docType": "3",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "afb7360433864876990e591f0036107c": 12,
+        "14820ec80d6d4597ab6f8d130bd3a1b6": 1,
+        "f8151fdc728a41ebbc304e11d39e5437": 10,
+        "935199e50e154dabbe34a962fd40842d": 1,
+        "b40aa8a7743b4304bf7af82ef6890d13": 1,
+        "9ba63133985d42cda948c6301d2bf7d5": 1,
+        "398691f1f785460098bbe5ee6590333c": 20,
+        "bf1b7b0953d842979fbb5acfa9df7d18": 1,
+        "f481a7812a11455ca71c88c49f2602a1": 2,
+        "8968fab564e743feaa89f13fab82c1e4": 1,
+        "08842a68e5644655bc648513ffbbbdbb": 2,
+        "fb11a1cdebf6433b8a3c664a100689e6": 2,
+        "70aa5812f21f4991bf427395d51849f4": 2
+      },
+      "BOM": [],
+      "updateTime": 1732109845,
+      "createTime": 1649758063,
+      "histories": [],
+      "created_at": "2022-04-12 13:07:43",
+      "updated_at": "2024-11-20 15:37:25"
+    },
+    {
+      "uuid": "48f840f35c6cb155bd43b03b553f1350",
+      "title": "PCB_DFPLAYER_2",
+      "filename": "PCB_DFPLAYER_2.json",
+      "description": "",
+      "docType": "3",
+      "master": "",
+      "thumb": "/images/thumb-default.png",
+      "components": {
+        "5cafa9ae5a9e4b2ab529c9f08b47eb94": 1,
+        "56c52345d17a4f3c8e6fa04aed103e55": 1,
+        "afb7360433864876990e591f0036107c": 2,
+        "14820ec80d6d4597ab6f8d130bd3a1b6": 1,
+        "f8151fdc728a41ebbc304e11d39e5437": 10,
+        "b40aa8a7743b4304bf7af82ef6890d13": 1,
+        "9ba63133985d42cda948c6301d2bf7d5": 1,
+        "398691f1f785460098bbe5ee6590333c": 2,
+        "8968fab564e743feaa89f13fab82c1e4": 1,
+        "08842a68e5644655bc648513ffbbbdbb": 2,
+        "fb11a1cdebf6433b8a3c664a100689e6": 2,
+        "70aa5812f21f4991bf427395d51849f4": 2
+      },
+      "BOM": [],
+      "updateTime": 1744835301,
+      "createTime": 1729969669,
+      "histories": [],
+      "created_at": "2024-10-26 22:07:49",
+      "updated_at": "2025-04-16 23:28:21"
+    }
+  ],
+  "sort": [],
+  "title": "DFPLAYER_2",
+  "foldername": "DFPLAYER_2",
+  "schfilename": "DFPLAYER_2A.json",
+  "schfilemtime": 1744835039157
+}
